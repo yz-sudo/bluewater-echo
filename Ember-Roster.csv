@@ -1,0 +1,648 @@
+﻿ID,Name,Fleet,Class
+S001,Astoria,Aegis,cv
+S002,Solstice,Eclipse,cv
+S003,Endeavour,Orion,cv
+S004,Meridian,Helios,cv
+S005,Arcadia,Boreal,cv
+S006,Dauntless,Boreal,cv
+S007,Resolute,Solaris,cv
+S008,Orion,Atlas,cv
+S009,Calypso,Tempest,cv
+S010,Odyssey,Aegis,cv
+S011,Constellation,Aegis,cv
+S012,Olympus,Eclipse,cv
+S013,Voyager,Orion,cv
+S014,Valiant,Helios,cv
+S015,Monarch,Boreal,cv
+S016,Regent,Boreal,cv
+S017,Horizon,Solaris,cv
+S018,Leviathan,Atlas,cv
+S019,Colossus,Tempest,cv
+S020,Fortuna,Aegis,cv
+S021,Argus,Aegis,cv
+S022,Nereus,Eclipse,cv
+S023,Borealis,Orion,dd
+S024,Northstorm,Helios,dd
+S025,Amberveil,Boreal,dd
+S026,Nightarc,Boreal,dd
+S027,Skystrike,Solaris,dd
+S028,Frostlight,Atlas,dd
+S029,Ironhaven,Tempest,dd
+S030,Embermark,Aegis,dd
+S031,Redfire,Aegis,dd
+S032,Flintrise,Eclipse,dd
+S033,Silverstar,Orion,dd
+S034,Steelveil,Helios,dd
+S035,Windarc,Boreal,dd
+S036,Cinderfall,Boreal,dd
+S037,Stormcrest,Solaris,dd
+S038,Vanguard,Atlas,dd
+S039,Obsidian,Tempest,dd
+S040,Coraltide,Aegis,dd
+S041,Thunderrise,Aegis,dd
+S042,Phantomstar,Eclipse,dd
+S043,Ivoryfang,Orion,dd
+S044,Sunsail,Helios,dd
+S045,Jadefall,Boreal,dd
+S046,Asterward,Boreal,dd
+S047,Arcticwing,Solaris,dd
+S048,Onyxwave,Atlas,dd
+S049,Goldtide,Tempest,dd
+S050,Polarstorm,Aegis,dd
+S051,Ravendrift,Aegis,dd
+S052,Sentinel,Eclipse,dd
+S053,Moonsail,Orion,dd
+S054,Azurelight,Helios,dd
+S055,Echoward,Boreal,dd
+S056,Northwing,Boreal,dd
+S057,Amberfire,Solaris,dd
+S058,Nightreach,Atlas,dd
+S059,Skystorm,Tempest,dd
+S060,Frostdrift,Aegis,dd
+S061,Ironarc,Aegis,dd
+S062,Emberstrike,Eclipse,dd
+S063,Redlight,Orion,dd
+S064,Flinthaven,Helios,dd
+S065,Silvermark,Boreal,dd
+S066,Steelfire,Boreal,dd
+S067,Windreach,Solaris,dd
+S068,Cinderstar,Atlas,dd
+S069,Stormveil,Tempest,dd
+S070,Bluearc,Aegis,dd
+S071,Novafall,Aegis,cg
+S072,Coralcrest,Eclipse,cg
+S073,Thunderhaven,Orion,cg
+S074,Phantommark,Helios,cg
+S075,Ivorytide,Boreal,cg
+S076,Nemesis,Boreal,cg
+S077,Jadestar,Solaris,cg
+S078,Asterfang,Atlas,cg
+S079,Arcticsail,Tempest,cg
+S080,Onyxfall,Aegis,ff
+S081,Goldcrest,Aegis,ff
+S082,Polarwing,Eclipse,ff
+S083,Ravenwave,Orion,ff
+S084,Ashtide,Helios,ff
+S085,Moonrise,Boreal,ff
+S086,Azuredrift,Boreal,ff
+S087,Echofang,Solaris,ff
+S088,Northsail,Atlas,ff
+S089,Amberlight,Tempest,ff
+S090,Trident,Aegis,ff
+S091,Skywing,Aegis,ff
+S092,Frostwave,Eclipse,ff
+S093,Ironreach,Orion,ff
+S094,Emberstorm,Helios,ff
+S095,Reddrift,Boreal,ff
+S096,Flintarc,Boreal,ff
+S097,Silverstrike,Solaris,ff
+S098,Steellight,Atlas,ff
+S099,Windward,Tempest,ff
+S100,Cindermark,Aegis,ff
+S101,Stormfire,Aegis,ff
+S102,Bluereach,Eclipse,ff
+S103,Novastar,Orion,ff
+S104,Coralveil,Helios,ff
+S105,Thunderarc,Boreal,ff
+S106,Phantomstrike,Boreal,ff
+S107,Ivorycrest,Solaris,ff
+S108,Sunhaven,Atlas,ff
+S109,Jademark,Tempest,ff
+S110,Astertide,Aegis,ff
+S111,Arcticrise,Aegis,ff
+S112,Onyxstar,Eclipse,ff
+S113,Goldveil,Orion,ff
+S114,Polarsail,Helios,ff
+S115,Ravenfall,Boreal,ff
+S116,Ashcrest,Boreal,ff
+S117,Moonhaven,Solaris,ff
+S118,Azurewave,Atlas,ff
+S119,Echotide,Tempest,ff
+S120,Northrise,Aegis,ff
+S121,Amberdrift,Aegis,ff
+S122,Nightfang,Eclipse,ff
+S123,Skysail,Orion,ff
+S124,Frostfall,Helios,ff
+S125,Ironward,Boreal,ff
+S126,Emberwing,Boreal,ff
+S127,Redwave,Solaris,ff
+S128,Flintreach,Atlas,ff
+S129,Silverstorm,Tempest,ff
+S130,Steeldrift,Aegis,ff
+S131,Windfang,Aegis,ff
+S132,Cinderstrike,Eclipse,ff
+S133,Stormlight,Orion,ff
+S134,Blueward,Helios,ff
+S135,Novamark,Boreal,ff
+S136,Coralfire,Boreal,ff
+S137,Thunderreach,Solaris,ff
+S138,Phantomstorm,Atlas,ff
+S139,Ivoryveil,Tempest,ff
+S140,Sunarc,Aegis,ff
+S141,Jadestrike,Aegis,ff
+S142,Astercrest,Eclipse,ff
+S143,Arctichaven,Orion,ff
+S144,Onyxmark,Helios,ff
+S145,Goldfire,Boreal,ff
+S146,Polarrise,Boreal,ff
+S147,Ravenstar,Solaris,ff
+S148,Ashveil,Atlas,ff
+S149,Moonarc,Tempest,ff
+S150,Azurefall,Aegis,ff
+S151,Echocrest,Aegis,ff
+S152,Northhaven,Eclipse,ff
+S153,Amberwave,Orion,ff
+S154,Nighttide,Helios,ff
+S155,Skyrise,Boreal,ff
+S156,Froststar,Boreal,ff
+S157,Ironfang,Solaris,pc
+S158,Embersail,Atlas,pc
+S159,Redfall,Tempest,pc
+S160,Flintward,Aegis,pc
+S161,Silverwing,Aegis,pc
+S162,Steelwave,Eclipse,pc
+S163,Windtide,Orion,pc
+S164,Cinderstorm,Helios,pc
+S165,Stormdrift,Boreal,pc
+S166,Bluefang,Boreal,pc
+S167,Novastrike,Solaris,pc
+S168,Corallight,Atlas,pc
+S169,Thunderward,Tempest,pc
+S170,Phantomwing,Aegis,pc
+S171,Ivoryfire,Aegis,pc
+S172,Sunreach,Eclipse,pc
+S173,Jadestorm,Orion,pc
+S174,Asterveil,Helios,pc
+S175,Arcticarc,Boreal,pc
+S176,Onyxstrike,Boreal,pc
+S177,Goldlight,Solaris,pc
+S178,Polarhaven,Atlas,pc
+S179,Ravenmark,Tempest,pc
+S180,Ashfire,Aegis,pc
+S181,Moonreach,Aegis,pc
+S182,Azurestar,Eclipse,pc
+S183,Echoveil,Orion,pc
+S184,Northarc,Helios,pc
+S185,Amberfall,Boreal,pc
+S186,Nightcrest,Boreal,pc
+S187,Skyhaven,Solaris,pc
+S188,Frostmark,Atlas,pc
+S189,Irontide,Tempest,pc
+S190,Emberrise,Aegis,pc
+S191,Redstar,Aegis,pc
+S192,Flintfang,Eclipse,pc
+S193,Silversail,Orion,pc
+S194,Steelfall,Helios,pc
+S195,Windcrest,Boreal,pc
+S196,Cinderwing,Boreal,pc
+S197,Stormwave,Solaris,pc
+S198,Bluetide,Atlas,pc
+S199,Novastorm,Tempest,lp
+S200,Coraldrift,Aegis,lp
+S201,Thunderfang,Aegis,lp
+S202,Phantomsail,Eclipse,lp
+S203,Ivorylight,Orion,lp
+S204,Sunward,Helios,lp
+S205,Jadewing,Boreal,lp
+S206,Asterfire,Boreal,lp
+S207,Arcticreach,Solaris,lp
+S208,Onyxstorm,Atlas,lp
+S209,Golddrift,Tempest,lp
+S210,Polararc,Aegis,lp
+S211,Ravenstrike,Aegis,lp
+S212,Ashlight,Eclipse,lp
+S213,Moonward,Orion,lp
+S214,Azuremark,Helios,lp
+S215,Echofire,Boreal,lp
+S216,Northreach,Boreal,lp
+S217,Amberstar,Solaris,lp
+S218,Nightveil,Atlas,lp
+S219,Skyarc,Tempest,lp
+S220,Froststrike,Aegis,lp
+S221,Ironcrest,Aegis,lp
+S222,Emberhaven,Eclipse,lp
+S223,Redmark,Orion,lp
+S224,Flinttide,Helios,lp
+S225,Silverrise,Boreal,lp
+S226,Steelstar,Boreal,lp
+S227,Windveil,Solaris,lp
+S228,Cindersail,Atlas,lp
+S229,Stormfall,Tempest,lp
+S230,Bluecrest,Aegis,lp
+S231,Novawing,Aegis,ss
+S232,Coralwave,Eclipse,ss
+S233,Thundertide,Orion,ss
+S234,Phantomrise,Helios,ss
+S235,Ivorydrift,Boreal,ss
+S236,Sunfang,Boreal,ss
+S237,Jadesail,Solaris,ss
+S238,Asterlight,Atlas,ss
+S239,Arcticward,Tempest,ss
+S240,Onyxwing,Aegis,ss
+S241,Goldwave,Aegis,ss
+S242,Polarreach,Eclipse,ss
+S243,Nautilus,Orion,ss
+S244,Ashdrift,Helios,ss
+S245,Moonfang,Boreal,ss
+S246,Azurestrike,Boreal,ss
+S247,Echolight,Solaris,ss
+S248,Northward,Atlas,ss
+S249,Ambermark,Tempest,ss
+S250,Nightfire,Aegis,ss
+S251,Skyreach,Aegis,ss
+S252,Froststorm,Eclipse,ss
+S253,Ironveil,Orion,ss
+S254,Emberarc,Helios,ss
+S255,Redstrike,Boreal,ss
+S256,Flintcrest,Boreal,ss
+S257,Silverhaven,Solaris,ss
+S258,Steelmark,Atlas,ss
+S259,Windfire,Tempest,ss
+S260,Cinderrise,Aegis,ss
+S261,Stormstar,Aegis,ss
+S262,Blueveil,Eclipse,ss
+S263,Novasail,Orion,ss
+S264,Coralfall,Helios,ss
+S265,Thundercrest,Boreal,ss
+S266,Phantomhaven,Boreal,ss
+S267,Ivorywave,Solaris,ss
+S268,Suntide,Atlas,ss
+S269,Jaderise,Tempest,ss
+S270,Asterdrift,Aegis,ss
+S271,Arcticfang,Aegis,ss
+S272,Onyxsail,Eclipse,ss
+S273,Goldfall,Orion,ss
+S274,Polarward,Helios,ss
+S275,Ravenwing,Boreal,ss
+S276,Ashwave,Boreal,ss
+S277,Moontide,Solaris,ss
+S278,Azurestorm,Atlas,ss
+S279,Echodrift,Tempest,ss
+S280,Northfang,Aegis,ss
+S281,Amberstrike,Aegis,ss
+S282,Nightlight,Eclipse,ss
+S283,Skyward,Orion,ss
+S284,Frostwing,Helios,ss
+S285,Ironfire,Boreal,ss
+S286,Emberreach,Boreal,ss
+A001,Kestrel X,Aegis,jet
+A002,Viper II,Eclipse,jet
+A003,Specter,Orion,jet
+A004,VX-14 Thunderfire,Helios,jet
+A005,VX-15 Phantomreach,Boreal,jet
+A006,VX-16 Ivorystar,Boreal,jet
+A007,VX-17 Sunveil,Solaris,jet
+A008,VX-18 Jadearc,Atlas,jet
+A009,VX-19 Asterfall,Tempest,jet
+A010,VX-20 Arcticcrest,Aegis,jet
+A011,VX-21 Onyxhaven,Aegis,jet
+A012,VX-22 Goldmark,Eclipse,jet
+A013,VX-23 Polartide,Orion,jet
+A014,VX-24 Ravenrise,Helios,jet
+A015,VX-25 Ashstar,Boreal,jet
+A016,VX-26 Moonveil,Boreal,jet
+A017,VX-27 Azuresail,Solaris,jet
+A018,F-35C Wraith,Atlas,jet
+A019,F/A-18E Talon,Tempest,jet
+A020,F-22A Apex,Aegis,jet
+A021,F-35B Mirage,Aegis,jet
+A022,F-35A Vortex,Eclipse,jet
+A023,F/A-18F Frostrise,Orion,jet
+A024,F/A-18C Irondrift,Helios,jet
+A025,F/A-18D Emberfang,Boreal,jet
+A026,F-15EX Redsail,Boreal,jet
+A027,F-15C Flintlight,Solaris,jet
+A028,F-15D Silverward,Atlas,jet
+A029,F-16C Steelwing,Tempest,jet
+A030,F-16D Windwave,Aegis,jet
+A031,F-16V Cinderreach,Aegis,jet
+A032,F-14A Tempest,Eclipse,jet
+A033,F-5E Bluedrift,Orion,jet
+A034,F-4E Novaarc,Helios,jet
+A035,F-16 Coralstrike,Boreal,jet
+A036,F-16 Thunderlight,Boreal,jet
+A037,T-38C Phantomward,Solaris,jet
+A038,T-45C Ivorymark,Atlas,jet
+A039,Su-57 Shade,Tempest,jet
+A040,Su-33 Jadereach,Aegis,jet
+A041,MiG-29K Asterstar,Aegis,jet
+A042,Su-35S Arcticveil,Eclipse,jet
+A043,Su-30SM Onyxarc,Orion,jet
+A044,Su-30MKI Goldstrike,Helios,jet
+A045,Su-30MKK Polarcrest,Boreal,jet
+A046,Su-30MKM Ravenhaven,Boreal,jet
+A047,Su-27SM Ashmark,Solaris,jet
+A048,Su-27UB Moonfire,Atlas,jet
+A049,MK2 Azurerise,Tempest,jet
+A050,MiG-35 Echostar,Aegis,jet
+A051,MiG-31BM Northveil,Aegis,jet
+A052,MiG-29SMT Ambersail,Eclipse,jet
+A053,MiG-29UPG Nightfall,Orion,jet
+A054,MiG-29UB Skycrest,Helios,jet
+A055,MiG-23 Frosthaven,Boreal,jet
+A056,MiG-21bis Ironwave,Boreal,jet
+A057,VX-67 Embertide,Solaris,jet
+A058,Rafale M,Atlas,jet
+A059,Rafale C Flintdrift,Tempest,jet
+A060,Rafale B,Aegis,jet
+A061,Mirage 2000-5 Steelsail,Aegis,jet
+A062,Mirage 2000C Windfall,Eclipse,jet
+A063,F1 Cinderward,Orion,jet
+A064,Mirage III Stormwing,Helios,jet
+A065,FGR4 Bluewave,Boreal,jet
+A066,VX-76 Novareach,Boreal,jet
+A067,EF-2000 Coralstorm,Solaris,jet
+A068,F-2000A Thunderdrift,Atlas,jet
+A069,VX-79 Phantomfang,Tempest,jet
+A070,VX-80 Ivorystrike,Aegis,jet
+A071,VX-81 Sunlight,Aegis,jet
+A072,VX-82 Jadeward,Eclipse,jet
+A073,F-2A Astermark,Orion,jet
+A074,F-2B Arcticfire,Helios,jet
+A075,F-15J Onyxreach,Boreal,jet
+A076,F-15DJ Goldstorm,Boreal,jet
+A077,Mk1 Polarveil,Solaris,jet
+A078,Mk1A Ravenarc,Atlas,jet
+A079,Su-30MKI Ashstrike,Tempest,jet
+A080,Mirage 2000I Moonlight,Aegis,jet
+A081,KF-21 Azurehaven,Aegis,jet
+A082,KF-16C Echomark,Eclipse,jet
+A083,FA-50 Northfire,Orion,jet
+A084,F-15K Amberrise,Helios,jet
+A085,TA-50 Nightstar,Boreal,jet
+A086,JF-17 Skyveil,Boreal,jet
+A087,JF-17B Frostarc,Solaris,jet
+A088,F-7PG Ironfall,Atlas,jet
+A089,VX-99 Embercrest,Tempest,jet
+A090,T2 Redhaven,Aegis,jet
+A091,VX-101 Flintwave,Aegis,jet
+A092,M-346FA Silvertide,Eclipse,jet
+A093,M-346 Steelrise,Orion,jet
+A094,VX-104 Windstar,Helios,jet
+A095,VX-105 Cinderfang,Boreal,jet
+A096,VX-106 Stormsail,Boreal,jet
+A097,VX-107 Bluefall,Solaris,jet
+A098,F-14AM Novaward,Atlas,jet
+A099,F-35I Coralwing,Tempest,jet
+A100,F-16I Thunderwave,Aegis,jet
+A101,F-15I Phantomtide,Aegis,jet
+A102,CF-188 Ivorystorm,Eclipse,jet
+A103,F/A-18F Sundrift,Orion,jet
+A104,F-15SA Jadefang,Helios,jet
+A105,F-15SG Asterstrike,Boreal,jet
+A106,AT-116 Arcticlight,Boreal,strike
+A107,AT-117 Onyxward,Solaris,strike
+A108,AT-118 Goldwing,Atlas,strike
+A109,AT-119 Polarfire,Tempest,strike
+A110,F-15E Ravenreach,Aegis,strike
+A111,A-10C Ashstorm,Aegis,strike
+A112,AV-8B Moondrift,Eclipse,strike
+A113,AC-130J Azurearc,Orion,strike
+A114,A-29 Echostrike,Helios,strike
+A115,AT-6E Northlight,Boreal,strike
+A116,EA-18G Amberhaven,Boreal,strike
+A117,Su-34 Nightmark,Solaris,strike
+A118,Su-25SM Skyfire,Atlas,strike
+A119,Su-24M Frostreach,Tempest,strike
+A120,MiG-31K Ironstar,Aegis,strike
+A121,M4 Emberveil,Aegis,strike
+A122,Su-25UB Redarc,Eclipse,strike
+A123,Tornado IDS Flintfall,Orion,strike
+A124,Tornado ECR Silvercrest,Helios,strike
+A125,AT-135 Steelhaven,Boreal,strike
+A126,Mirage 2000D Windmark,Boreal,strike
+A127,AT-137 Cindertide,Solaris,strike
+A128,A-1M Stormrise,Atlas,strike
+A129,AT-139 Bluestar,Tempest,strike
+A130,AT-140 Novafang,Aegis,strike
+A131,L-159 Coralsail,Aegis,strike
+A132,L-39 Thunderfall,Eclipse,strike
+A133,L-39NG Phantomcrest,Orion,strike
+A134,A-4AR Ivorywing,Helios,strike
+A135,AT-145 Sunwave,Boreal,strike
+A136,Mk120 Jadetide,Boreal,strike
+A137,BX-147 Asterstorm,Solaris,bomber
+A138,BX-148 Arcticdrift,Atlas,bomber
+A139,BX-149 Onyxfang,Tempest,bomber
+A140,BX-150 Goldsail,Aegis,bomber
+A141,B-2A Spirit,Aegis,bomber
+A142,B-1B Ravenward,Eclipse,bomber
+A143,B-52H Ashwing,Orion,bomber
+A144,B-21 Moonwave,Helios,bomber
+A145,Tu-160M Swan,Boreal,bomber
+A146,Tu-95MS Echostorm,Boreal,bomber
+A147,M3 Northdrift,Solaris,bomber
+A148,Tu-160 Amberarc,Atlas,bomber
+A149,AE-159 Nightstrike,Tempest,patrol
+A150,AE-160 Skylight,Aegis,patrol
+A151,AE-161 Frostward,Aegis,patrol
+A152,AE-162 Ironmark,Eclipse,patrol
+A153,AE-163 Emberfire,Orion,patrol
+A154,AE-164 Redreach,Helios,patrol
+A155,AE-165 Flintstar,Boreal,patrol
+A156,AE-166 Silverveil,Boreal,patrol
+A157,AE-167 Steelarc,Solaris,patrol
+A158,E-2D Oracle,Atlas,patrol
+A159,P-8A Cindercrest,Tempest,patrol
+A160,E-3G Stormhaven,Aegis,patrol
+A161,E-2C Bluemark,Aegis,patrol
+A162,E-7A Novatide,Eclipse,patrol
+A163,P-3C Coralrise,Orion,patrol
+A164,EP-3E Thunderstar,Helios,patrol
+A165,RC-135V Phantomveil,Boreal,patrol
+A166,U-2S Ivorysail,Boreal,patrol
+A167,E-6B Sunfall,Solaris,patrol
+A168,E-11A Jadecrest,Atlas,patrol
+A169,WC-135R Asterwing,Tempest,patrol
+A170,A-50U Arcticwave,Aegis,patrol
+A171,Tu-142MZ Onyxtide,Aegis,patrol
+A172,Il-38N Goldrise,Eclipse,patrol
+A173,Tu-214R Polardrift,Orion,patrol
+A174,Il-20M Ravenfang,Helios,patrol
+A175,AE-185 Ashsail,Boreal,patrol
+A176,P-1 Moonfall,Boreal,patrol
+A177,E-767 Azureward,Solaris,patrol
+A178,UP-3D Echowing,Atlas,patrol
+A179,EP-3 Northwave,Tempest,patrol
+A180,ATL2 Amberreach,Aegis,patrol
+A181,AE-191 Nightstorm,Aegis,patrol
+A182,AE-192 Skydrift,Eclipse,patrol
+A183,AE-193 Frostfang,Orion,patrol
+A184,AE-194 Ironstrike,Helios,patrol
+A185,AE-195 Emberlight,Boreal,patrol
+A186,G550 Redward,Boreal,patrol
+A187,G550 Flintmark,Solaris,patrol
+A188,E-99M Silverfire,Atlas,patrol
+A189,R-99 Steelreach,Tempest,patrol
+A190,P-95 Windstorm,Aegis,patrol
+A191,P-8I Cinderveil,Aegis,patrol
+A192,A-50EI Stormarc,Eclipse,patrol
+A193,EMB-145 Bluestrike,Orion,patrol
+A194,C295 Novacrest,Helios,patrol
+A195,CN235 Coralhaven,Boreal,patrol
+A196,AE-206 Thundermark,Boreal,patrol
+A197,AE-207 Phantomfire,Solaris,patrol
+A198,CP-140 Ivoryrise,Atlas,patrol
+A199,HX-209 Sunstar,Tempest,heli
+A200,HX-210 Jadeveil,Aegis,heli
+A201,HX-211 Astersail,Aegis,heli
+A202,HX-212 Arcticfall,Eclipse,heli
+A203,HX-213 Onyxcrest,Orion,heli
+A204,HX-214 Goldhaven,Helios,heli
+A205,HX-215 Polarwave,Boreal,heli
+A206,HX-216 Raventide,Boreal,heli
+A207,HX-217 Ashrise,Solaris,heli
+A208,HX-218 Moonstar,Atlas,heli
+A209,MH-60R Azurefang,Tempest,heli
+A210,MH-60S Echosail,Aegis,heli
+A211,AH-64E Ghost,Aegis,heli
+A212,AH-1Z Amberward,Eclipse,heli
+A213,UH-1Y Nightwing,Orion,heli
+A214,UH-60M Skywave,Helios,heli
+A215,SH-60B Frosttide,Boreal,heli
+A216,CH-53K Ironstorm,Boreal,heli
+A217,CH-47F Nomad,Solaris,heli
+A218,MH-47G Redfang,Atlas,heli
+A219,MH-6M Flintstrike,Tempest,heli
+A220,OH-58D Silverlight,Aegis,heli
+A221,V-22 Osprey,Aegis,heli
+A222,CMV-22B Windwing,Eclipse,heli
+A223,HH-60W Cinderfire,Orion,heli
+A224,MH-65 Stormreach,Helios,heli
+A225,AH-64D Bluestorm,Boreal,heli
+A226,Ka-52K Novaveil,Boreal,heli
+A227,Ka-27PL Coralarc,Solaris,heli
+A228,Ka-28 Thunderstrike,Atlas,heli
+A229,Ka-29 Phantomlight,Tempest,heli
+A230,Ka-31 Ivoryhaven,Aegis,heli
+A231,Mi-28NM Sunmark,Aegis,heli
+A232,Mi-24P Jadefire,Eclipse,heli
+A233,Mi-35M Asterrise,Orion,heli
+A234,Mi-8MT Arcticstar,Helios,heli
+A235,V5 Onyxveil,Boreal,heli
+A236,Mi-26 Goldarc,Boreal,heli
+A237,Ka-52 Polarfall,Solaris,heli
+A238,Ka-226 Ravencrest,Atlas,heli
+A239,NH90 Ashhaven,Tempest,heli
+A240,NH90 Moonmark,Aegis,heli
+A241,HX-251 Azuretide,Aegis,heli
+A242,H225M Echorise,Eclipse,heli
+A243,H160M Northstar,Orion,heli
+A244,H145M Amberfang,Helios,heli
+A245,AS565 Nightsail,Boreal,heli
+A246,AS532 Skyfall,Boreal,heli
+A247,AS332 Frostcrest,Solaris,heli
+A248,AS365 Ironwing,Atlas,heli
+A249,SA330 Emberwave,Tempest,heli
+A250,SA342 Redtide,Aegis,heli
+A251,Merlin HM2,Aegis,heli
+A252,HMA2 Silverdrift,Eclipse,heli
+A253,Mk88 Steelfang,Orion,heli
+A254,Mk42 Windsail,Helios,heli
+A255,HC4 Cinderlight,Boreal,heli
+A256,AW101 Stormward,Boreal,heli
+A257,AW159 Bluewing,Solaris,heli
+A258,AW139M Novafire,Atlas,heli
+A259,AW169M Coralreach,Tempest,heli
+A260,A129 Thunderstorm,Aegis,heli
+A261,AW249 Phantomdrift,Aegis,heli
+A262,SH-60K Ivoryarc,Eclipse,heli
+A263,SH-60L Sunstrike,Orion,heli
+A264,OH-1 Jadelight,Helios,heli
+A265,UH-2 Asterhaven,Boreal,heli
+A266,HX-276 Arcticmark,Boreal,heli
+A267,HX-277 Onyxfire,Solaris,heli
+A268,HX-278 Goldreach,Atlas,heli
+A269,KUH-1 Polarstar,Tempest,heli
+A270,MUH-1 Ravenveil,Aegis,heli
+A271,HX-281 Asharc,Aegis,heli
+A272,T129 Moonstrike,Eclipse,heli
+A273,T625 Azurecrest,Orion,heli
+A274,AH-2 Echohaven,Helios,heli
+A275,UQ-285 Northmark,Boreal,drone
+A276,UQ-286 Ambertide,Boreal,drone
+A277,UQ-287 Nightrise,Solaris,drone
+A278,UQ-288 Skystar,Atlas,drone
+A279,UQ-289 Frostveil,Tempest,drone
+A280,UQ-290 Ironsail,Aegis,drone
+A281,UQ-291 Emberfall,Aegis,drone
+A282,UQ-292 Redcrest,Eclipse,drone
+A283,UQ-293 Flintwing,Orion,drone
+A284,UQ-294 Silverwave,Helios,drone
+A285,MQ-9B Steeltide,Boreal,drone
+A286,MQ-9A Windrise,Boreal,drone
+A287,MQ-4C Cinderdrift,Solaris,drone
+A288,RQ-4B Stormfang,Atlas,drone
+A289,MQ-25A Bluesail,Tempest,drone
+A290,MQ-1C Novalight,Aegis,drone
+A291,RQ-170 Coralward,Aegis,drone
+A292,MQ-8C Thunderwing,Eclipse,drone
+A293,RQ-21A Phantomwave,Orion,drone
+A294,XQ-58A Ivoryreach,Helios,drone
+A295,RQ-7B Sunstorm,Boreal,drone
+A296,TB2 Jadedrift,Boreal,drone
+A297,TB3 Asterarc,Solaris,drone
+A298,UQ-308 Arcticstrike,Atlas,drone
+A299,UQ-309 Onyxlight,Tempest,drone
+A300,UQ-310 Goldward,Aegis,drone
+A301,UQ-311 Polarmark,Aegis,drone
+A302,UQ-312 Ravenfire,Eclipse,drone
+A303,UQ-313 Ashreach,Orion,drone
+A304,UQ-314 Moonstorm,Helios,drone
+A305,UQ-315 Azureveil,Boreal,drone
+A306,UQ-316 Echoarc,Boreal,drone
+A307,UQ-317 Northstrike,Solaris,drone
+A308,UQ-318 Ambercrest,Atlas,drone
+A309,UQ-319 Nighthaven,Tempest,drone
+A310,UQ-320 Skymark,Aegis,drone
+A311,UQ-321 Frostfire,Aegis,drone
+A312,S-70 Ironrise,Eclipse,drone
+A313,UQ-323 Emberstar,Orion,drone
+A314,UQ-324 Redveil,Helios,drone
+A315,UQ-325 Flintsail,Boreal,drone
+A316,MQ-28 Silverfall,Boreal,drone
+A317,CX-327 Steelcrest,Solaris,support
+A318,CX-328 Windhaven,Atlas,support
+A319,CX-329 Cinderwave,Tempest,support
+A320,CX-330 Stormtide,Aegis,support
+A321,CX-331 Bluerise,Aegis,support
+A322,CX-332 Novadrift,Eclipse,support
+A323,CX-333 Coralfang,Orion,support
+A324,C-2A Thundersail,Helios,support
+A325,KC-46A Phantomfall,Boreal,support
+A326,C-17A Ivoryward,Boreal,support
+A327,C-5M Sunwing,Solaris,support
+A328,C-130J Jadewave,Atlas,support
+A329,KC-135R Asterreach,Tempest,support
+A330,KC-130J Arcticstorm,Aegis,support
+A331,C-130H Onyxdrift,Aegis,support
+A332,C-40A Goldfang,Eclipse,support
+A333,C-37B Polarstrike,Orion,support
+A334,C-12 Ravenlight,Helios,support
+A335,LC-130H Ashward,Boreal,support
+A336,MC-130J Moonwing,Boreal,support
+A337,HC-130J Azurefire,Solaris,support
+A338,MD-90A Echoreach,Atlas,support
+A339,Il-78M Northstorm,Tempest,support
+A340,An-124 Amberveil,Aegis,support
+A341,An-26 Nightarc,Aegis,support
+A342,An-12 Skystrike,Eclipse,support
+A343,An-72 Frostlight,Orion,support
+A344,Il-112V Ironhaven,Helios,support
+A345,An-148 Embermark,Boreal,support
+A346,A400M Redfire,Boreal,support
+A347,A330 Flintrise,Solaris,support
+A348,C-27J Silverstar,Atlas,support
+A349,C295 Steelveil,Tempest,support
+A350,CN235 Windarc,Aegis,support
+A351,A310 Cinderfall,Aegis,support
+A352,C-160 Stormcrest,Eclipse,support
+A353,KC-390 Bluehaven,Orion,support
+A354,C-97 Novawave,Helios,support
+A355,C-2 Coraltide,Boreal,support
+A356,US-2 Thunderrise,Boreal,support
+A357,DHC-6 Phantomstar,Solaris,support
+A358,CC-295 Ivoryfang,Atlas,support
+A359,An-32 Sunsail,Tempest,support
+A360,An-70 Jadefall,Aegis,support
+A361,An-178 Asterward,Aegis,support

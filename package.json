@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.5",
+    "three": "^0.171.0"
+  },
+  "name": "bluewater",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node checks/sim.cjs"
+  }
+}
