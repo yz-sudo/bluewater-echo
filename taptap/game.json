@@ -1,0 +1,38 @@
+{
+  "title": "深蓝战线 · 逆潮回声",
+  "desc": "驾驶航母穿越峡湾，扫描锁敌或用诱饵反查信号源，突破三道封锁。",
+  "howto": [
+    "点扫描找出金色源舰，交替发射舰炮和导弹",
+    "敌方发射时放诱饵，反查目标并引走来弹",
+    "第二段起，扫描后立即驶离红圈或开启屏障",
+    "暂停后返回港口，进入战役或更换编队"
+  ],
+  "hint": "点扫描，再用舰炮和导弹集火",
+  "tags": [
+    "海战",
+    "策略",
+    "3D"
+  ],
+  "category": "action",
+  "inputs": [
+    "tap",
+    "mouse",
+    "keyboard"
+  ],
+  "platforms": [
+    "mobile",
+    "desktop"
+  ],
+  "orientation": "any",
+  "cover": "cover.webp",
+  "poster": "#0a2137",
+  "mark": "⚓",
+  "ai": true,
+  "takeover": "fresh",
+  "demo": {
+    "maxMs": 8000,
+    "maxScore": 4,
+    "maxLevel": 1,
+    "end": "restart"
+  }
+}

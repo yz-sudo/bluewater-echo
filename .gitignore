@@ -1,0 +1,10 @@
+node_modules/
+dist/
+index.html
+!src/index.html
+checks/**/*.html
+checks/release/
+checks/cloud-bake
+checks/cloud-view.png
+.DS_Store
+.taptap-play.json

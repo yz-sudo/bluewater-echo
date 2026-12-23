@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Bluewater: Echo Strait",
+    "desc": "Hunt the hidden transmitter. Launch aircraft, lure missiles away and break three blockades in an Arctic fjord.",
+    "howto": [
+      "Scan, then hit the gold target with guns and missiles.",
+      "Drop a decoy as enemy missiles approach.",
+      "From wave two, move out of the red circle or shield after scanning.",
+      "Pause and return to port for campaigns and fleet selection."
+    ],
+    "hint": "Scan, then fire guns and missiles",
+    "tags": [
+      "Naval",
+      "Strategy",
+      "3D"
+    ]
+  },
+  "ui": {
+    "port": "Fleet Harbor",
+    "target": "Find the transmitter",
+    "counter": "Dodge the salvo",
+    "boss": "Sink the carrier"
+  }
+}
